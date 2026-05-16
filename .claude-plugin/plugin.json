@@ -1,0 +1,19 @@
+{
+  "name": "ralph-loop",
+  "version": "0.1.0",
+  "description": "Recursive manager-loop for spec-driven, TDD-backed engineering with human-in-the-loop checkpoints and persona-based QA. The main session acts as a manager that fans work out to subagents, persists state to docs/ralph-state/, and iterates against a roadmap until the goal is met.",
+  "author": {
+    "name": "Diprotiv",
+    "email": "diprotis@amazon.com"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ralph-loop",
+    "spec-driven",
+    "tdd",
+    "manager-agent",
+    "hitl",
+    "qa",
+    "linear"
+  ]
+}

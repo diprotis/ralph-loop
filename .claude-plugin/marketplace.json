@@ -1,0 +1,45 @@
+{
+  "$schema": "https://www.schemastore.org/claude-code-marketplace.json",
+  "name": "ralph-loop",
+  "owner": {
+    "name": "Diprotiv",
+    "email": "diprotis@amazon.com"
+  },
+  "description": "Recursive manager-loop for spec-driven TDD with human-in-the-loop checkpoints and persona-based QA. A Claude Code plugin marketplace containing a single plugin.",
+  "plugins": [
+    {
+      "name": "ralph-loop",
+      "source": ".",
+      "description": "Drives a Linear issue from spec to merged code via a recursive manager-loop. The main session acts as a manager; it fans research and implementation out to subagents, persists state to docs/ralph-state/, and iterates until the issue is verifiably done — with HITL checkpoints at every big decision. Composes with /to-prd, /to-issues, /tdd, /grill-with-docs, /diagnose, /handoff.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Diprotiv",
+        "email": "diprotis@amazon.com"
+      },
+      "homepage": "https://github.com/diprotis/ralph-loop",
+      "license": "MIT",
+      "category": "engineering",
+      "keywords": [
+        "ralph-loop",
+        "spec-driven",
+        "tdd",
+        "manager-agent",
+        "hitl",
+        "qa",
+        "linear",
+        "subagents"
+      ],
+      "commands": [
+        "ralph",
+        "ralph-qa",
+        "ralph-status",
+        "setup-ralph"
+      ],
+      "skills": [
+        "ralph-loop",
+        "ralph-qa",
+        "setup-ralph-loop"
+      ]
+    }
+  ]
+}
