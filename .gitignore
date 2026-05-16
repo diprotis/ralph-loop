@@ -1,0 +1,20 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Python (in case anyone tries to script in here)
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# Local-only ralph state — don't commit transient resume/stuck files
+docs/ralph-state/RESUME-AT.md
+docs/ralph-state/STUCK-AT.md
+docs/ralph-state/.scratch/
