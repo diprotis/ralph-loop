@@ -9,7 +9,7 @@
   "plugins": [
     {
       "name": "ralph-loop",
-      "source": ".",
+      "source": "./",
       "description": "Drives a Linear issue from spec to merged code via a recursive manager-loop. The main session acts as a manager; it fans research and implementation out to subagents, persists state to docs/ralph-state/, and iterates until the issue is verifiably done — with HITL checkpoints at every big decision. Composes with /to-prd, /to-issues, /tdd, /grill-with-docs, /diagnose, /handoff.",
       "version": "0.1.0",
       "author": {
@@ -28,17 +28,6 @@
         "qa",
         "linear",
         "subagents"
-      ],
-      "commands": [
-        "ralph",
-        "ralph-qa",
-        "ralph-status",
-        "setup-ralph"
-      ],
-      "skills": [
-        "ralph-loop",
-        "ralph-qa",
-        "setup-ralph-loop"
       ]
     }
   ]
